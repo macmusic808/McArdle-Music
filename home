@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>McArdle Music | Finger Lakes Music Lessons & Studio Services</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+<header class="site-header">
+    <h1 class="logo">McArdle Music</h1>
+    <nav class="nav">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="services.html">Services</a>
+        <a href="contact.html">Contact</a>
+    </nav>
+</header>
+
+<!-- HERO SECTION -->
+<section class="hero">
+    <h2>Finger Lakes Music Lessons & Creative Studio Services</h2>
+    <p>Personalized instruction, composition guidance, and modern production — in person or online.</p>
+    <div class="hero-buttons">
+        <a href="contact.html" class="btn">Book a Lesson</a>
+        <a href="contact.html" class="btn secondary">Free Consultation</a>
+    </div>
+</section>
+
+<!-- FEATURES -->
+<section class="features">
+    <div class="feature">
+        <h3>Private Lessons & Coaching</h3>
+        <p>Guitar, theory, composition, and production — tailored to your goals, in a welcoming creative environment.</p>
+    </div>
+    <div class="feature">
+        <h3>Studio & Production Services</h3>
+        <p>Mixing, mastering, session work, beat production, and custom music for artists and creators.</p>
+    </div>
+    <div class="feature">
+        <h3>Workshops & Community Programs</h3>
+        <p>Songwriting, home recording, guitar intensives, and group programs throughout the Finger Lakes.</p>
+    </div>
+</section>
+
+<!-- TESTIMONIALS -->
+<section class="testimonials">
+    <h2>What Students Say</h2>
+    <blockquote>
+        “Learning with McArdle Music gave me the confidence to write and record my first original track.”
+    </blockquote>
+    <blockquote>
+        “Clear instruction, real musical insight, and genuinely supportive teaching.”
+    </blockquote>
+</section>
+
+<!-- FOOTER -->
+<footer class="site-footer">
+    <p>&copy; 2025 McArdle Music – Finger Lakes, NY</p>
+    <p><a href="contact.html">Get in Touch</a></p>
+</footer>
+
+</body>
+</html>
